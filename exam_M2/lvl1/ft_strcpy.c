@@ -1,21 +1,21 @@
 /* ************************************************************************** */
 /*                                                                            */
 /*                                                        :::      ::::::::   */
-/*   ft_putstr.c                                        :+:      :+:    :+:   */
+/*   ft_strcpy.c                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
 /*   By: frgonzal <frgonzal@student.42malaga.com>   +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
-/*   Created: 2026/12/19 14:55:03 by frgonzal          #+#    #+#             */
-/*   Updated: 2026/12/19 14:55:03 by frgonzal         ###   ########.fr       */
+/*   Created: 2026/12/19 15:19:18 by frgonzal          #+#    #+#             */
+/*   Updated: 2026/12/19 15:24:27 by frgonzal         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
-void	ft_putstr(char *str)
+char	*strcpy(char *dest, const char *src)
 {
-	char	*str_end;
+	int	i;
 
-	str_end = str;
-	while (str_end && *str_end)
-		str_end++;
-	write(1, str, str_end - str);
+	for (i = 0; src[i]; i++)
+		dest[i] = src[i];
+	dest[i] = 0;
+	return (dest);
 }
